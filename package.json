@@ -23,7 +23,6 @@
     "morgan": "~1.9.1",
     "pug": "^2.0.3",
     "qr-image": "~2.0.0",
-    "request": "^2.88.0",
     "static-favicon": "~1.0.0"
   },
   "devDependencies": {
